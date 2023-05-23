@@ -1,3 +1,3 @@
-## Bem vindo ao WIKI do projeto do bot inteligente de discord para a UNINOVE.
+## Bem vindo ao BOT UNI9
 
-AQUI ENTRA O TEXTO 
+AQUI ENTRA O TEXTO... 
