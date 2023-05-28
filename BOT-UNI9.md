@@ -17,11 +17,11 @@ O Bot funciona da seguinte forma, um usuário escreve um comando no chat do disc
 
 Aqui temos, o usuário ( Zero ) usando o comando “.help” que é o comando que ensina como usar o bot:
 
-![cmdHelp](https://github.com/Matag-e/SITEBOT/assets/50279606/c4160a36-8ee3-4384-8720-7033e9bb64f2)
+![cmdhelp](https://github.com/Matag-e/SITEBOT/assets/50279606/7bfe467b-5227-456e-bb0c-7b98fac3ab31)
 
 E como é um dos comandos aceitáveis resultará na seguinte mensagem:
 
-![imgHelp](https://github.com/Matag-e/SITEBOT/assets/50279606/6b35b653-a036-40ee-bd55-970950962af1)
+![imgHelp](https://github.com/Matag-e/SITEBOT/assets/50279606/2111568f-40a8-4ea2-90c7-f7346f445fa1)
 
 Cada comando irá realizar uma ação diferente pré-programada dentro da programação, caso alguém digite um comando que não foi informado no desenvolvimento, o bot passara a ignorar a mensagem e irá responder apenas aqueles para ele tem instruções pré-definidas.
 
