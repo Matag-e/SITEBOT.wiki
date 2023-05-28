@@ -1,8 +1,9 @@
 # Bem vindo ao BOT UNI9
 
+
 O **BOT UNI9** foi desenvolvido com intenção de auxiliar em servidores do Discord com alguns coisas simples que normalmente não são tão explícitas no próprio programa e pensando também no usuario, programamos um BOT onde ele executa alguns [Comandos](https://github.com/Matag-e/SITEBOT/wiki/Comandos) que facilitará a vida do usuario.
 
-O bot em si foi desenvolvido na linguagem python e projetado para funcionar dentro do aplicativo e site do Discord, onde ele foi criado e é identificado pelo id: 931767167718924288, que foi gerado pela própria plataforma e tem licença para ser utilizado e é apresentado da seguinte forma:
+O bot em si foi desenvolvido na linguagem python e projetado para funcionar dentro do aplicativo e site do Discord, onde ele foi criado e é identificado pelo **ID: 931767167718924288**, que foi gerado pela própria plataforma e tem licença para ser utilizado e é apresentado da seguinte forma:
 
 ![botdiscord](https://github.com/Matag-e/SITEBOT/assets/50279606/346ae3e8-e072-4462-9176-2a6a84e51bb3)
 
@@ -10,7 +11,7 @@ Após a criação e definição de nome e imagem do Bot, começa a etapa de prog
 
 ## IDENTIFICADOR
 
-O Bot funciona da seguinte forma, um usuário escreve um comando no chat do discord junto de um prefixo pré-programado que identifica a palavra como um comando, no nosso caso é o **“.”** e o bot. identificara se é um comando para qual ele foi programado para responder, se sim ele realizara uma ação, se não for ele irá ignorar, da seguinte forma:
+O Bot funciona da seguinte forma, um usuário escreve um comando no chat do discord junto de um prefixo pré-programado que identifica a palavra como um comando, no nosso caso é o **“.”** e o bot. identificara se é um comando para qual ele foi programado para responder, se sim ele realizara uma ação, se não for ele irá ignorar.
 
 ## **COMO USAR OS [COMANDOS](https://github.com/Matag-e/SITEBOT/wiki/Comandos)**
 
