@@ -30,3 +30,13 @@ Nesta pagina, temos os comandos que nosso bot realiza, por ser um projeto em des
 
 ###### .leave
 >![leave](https://i.imgur.com/DJ1ySmy.png)
+
+##### Comando para ver os desenvolvedores do BOT.
+
+###### .dev
+>![dev](https://i.imgur.com/y9riu17.png)
+
+##### Comando para ver todos os comandos do BOT.
+
+###### .help
+>![help](https://i.imgur.com/xWgdPm4.png)
