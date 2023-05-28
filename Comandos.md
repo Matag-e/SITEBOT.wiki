@@ -1,4 +1,4 @@
-Nesta pagina, temos os comandos que nosso bot realiza, por ser um projeto em desenvolvimento temos comandos básicos, porém com o passar do tempo vamos implementar mais alguns comandos e deixar o bot completo.
+Temos os comandos que nosso bot realiza, por ser um projeto em desenvolvimento temos comandos básicos, porém com o passar do tempo vamos implementar mais alguns comandos e deixar o bot completo.
 
 
 ##### Comando para realizar um calculo:
